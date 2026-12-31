@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "frohman-command-token-gatekeeper": {
+      "type": "http",
+      "url": "https://api.frohmancommand.example/mcp",
+      "headers": {
+        "Authorization": "Bearer ${TGC_API_KEY}"
+      },
+      "note": "Pre-launch placeholder. The maintainer must replace this URL with the real hosted endpoint at launch. Paid third-party service: Solo $15/month, Team $49/month, 14-day trial. Requires the customer's TGC_API_KEY."
+    }
+  }
+}

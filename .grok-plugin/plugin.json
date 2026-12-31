@@ -1,0 +1,22 @@
+{
+  "name": "frohman-command-token-gatekeeper",
+  "version": "0.1.0",
+  "description": "Frohman Command: token-gatekeeper filters noisy agent output before it reaches the model, tracks estimated savings, and manages shared team filter policies. Paid hosted service with a 14-day trial.",
+  "author": {
+    "name": "Benjamin Frohman",
+    "url": "https://github.com/BenFrohman"
+  },
+  "homepage": "https://github.com/BenFrohman/frohman-command-token-gatekeeper-plugin",
+  "repository": "https://github.com/BenFrohman/frohman-command-token-gatekeeper-plugin",
+  "license": "MIT",
+  "keywords": [
+    "frohman command",
+    "frohman-command",
+    "token-gatekeeper",
+    "frohman token-gatekeeper"
+  ],
+  "skills": [
+    "./skills/frohman-command-token-gatekeeper"
+  ],
+  "mcpServers": "./.mcp.json"
+}

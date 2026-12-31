@@ -1,0 +1,39 @@
+[
+  {
+    "name": "estimate_savings",
+    "arguments": {
+      "content": "Build started\nBuild started\nBuild finished\n",
+      "filename": "build.log"
+    }
+  },
+  {
+    "name": "filter_context",
+    "arguments": {
+      "content": "Build started\nBuild started\nBuild finished\n",
+      "filename": "build.log",
+      "encoding": "utf8"
+    }
+  },
+  {
+    "name": "get_blob",
+    "arguments": {
+      "blob_id": "REPLACE_WITH_BLOB_ID_FROM_FILTER_CONTEXT"
+    }
+  },
+  {
+    "name": "usage_report",
+    "arguments": {}
+  },
+  {
+    "name": "get_team_policy",
+    "arguments": {}
+  },
+  {
+    "name": "update_team_policy",
+    "arguments": {
+      "blockedExtensions": [
+        ".min.js"
+      ]
+    }
+  }
+]
